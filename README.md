@@ -1,15 +1,15 @@
 # Kunal Patel — Portfolio
 
-Editorial React + Vite portfolio featuring a multi-motion opening crowd hero, scroll-driven 3D flipping portrait card, light/dark theme toggle, interactive project folders, self-drawing career roadmap, and filterable credentials.
+**Live Site:** https://kunalpatel-portfolio.pages.dev/
 
-## Customizing Your Portrait Photo
+Personal portfolio built with **React**, **Vite**, and **Framer Motion** featuring a dark indigo theme (`#0b0c10` / `#7b6dff`), interactive mouse-parallax background aura and floating particles, draggable 3D project showcase ribbon, case study modals, career timeline, filterable credentials, printable Resume modal, and an integrated Ask AI assistant.
 
-The scroll-animated portrait card checks for `/my-photo.jpg`. To display your own photo:
+## Tech Stack
 
-1. Save your portrait photo as `public/my-photo.jpg`.
-2. Refresh the page — it will automatically appear on the front face of the scrolling 3D portrait card (replacing the default illustrated crop).
+- **Frontend:** React 18, Vite 6, Framer Motion, Lucide Icons
+- **Hosting:** Cloudflare Pages (`https://kunalpatel-portfolio.pages.dev/`)
 
-## Run locally
+## Run Locally
 
 ```bash
 npm install
@@ -18,9 +18,9 @@ npm run dev
 
 Open `http://localhost:5173/` in your browser.
 
-## Build for production
+## Build & Deploy (Cloudflare Pages)
 
 ```bash
 npm run build
-npm run preview
+npx --yes wrangler pages deploy dist --project-name=kunalpatel-portfolio --branch=main --commit-dirty=true
 ```
